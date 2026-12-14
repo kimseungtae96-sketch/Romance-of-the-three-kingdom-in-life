@@ -1,0 +1,2079 @@
+{
+ "format": "params11",
+ "version": "1.2.3",
+ "values": {
+  "ADV": {
+   "FAVORABLE": 1.45,
+   "EVEN": 1.0,
+   "UNFAVORABLE": 0.7
+  },
+  "BANDIT_ARMED_MIN": 50,
+  "BANDIT_GRADE_RISK": "0.005 · 0.015 (하루 위험도)",
+  "BANDIT_MOB": "LOW 30 · 20 / MID 80 · 30 / HIGH 200 · 40 / ATTACKER_UP 300 · 60 / ATTACKER_SURGE 500 · 70",
+  "BANDIT_SIGHT_P0": 0.3,
+  "BANDIT_SIGHT_RANGE": 0.5,
+  "BANDIT_SIGHT_STEALTH": 0.15,
+  "BANDIT_SIGHT_WIT": 0.005,
+  "CHEER_MORALE_K": 0.05,
+  "CHK_CI": 0.05,
+  "CHK_KNOWN_CAP": 3,
+  "CHK_P0": {
+   "CITY": 0.25,
+   "GATE": 0.35,
+   "FORT": 0.3,
+   "FERRY": 0.2,
+   "PORT": 0.2,
+   "VILLAGE": 0.08,
+   "TRIBAL": 0.08
+  },
+  "CHK_P_MAX": 0.95,
+  "CHK_P_MIN": 0.03,
+  "CHK_STEALTH": 0.1,
+  "CHK_WANTED": 0.15,
+  "CHK_WAYLAY": 0.08,
+  "CHK_WAYLAY_CAP": 2,
+  "CHK_W_FAME": 0.4,
+  "CHK_W_KNOWN": 0.12,
+  "CHK_W_WIT": 0.3,
+  "DEBATE_GRADE_LOSS": -0.2,
+  "DEBATE_GRADE_ROUT_LOSS": -0.5,
+  "DEBATE_GRADE_WIN": 0.4,
+  "DIP_BROKEN_CAP": 3,
+  "DIP_BROKEN_DAYS": 1080,
+  "DIP_THREAT_CAP": 2,
+  "DIP_W_ANNEX_POST": 0.3,
+  "DIP_W_ANNEX_PRIDE": 0.5,
+  "DIP_W_ANNEX_SUCC": 0.25,
+  "DIP_W_BOND": 0.15,
+  "DIP_W_BROKEN": 0.2,
+  "DIP_W_DEBATE": 0.35,
+  "DIP_W_DUTY": 0.35,
+  "DIP_W_ENVOY": 0.25,
+  "DIP_W_FAME": 0.1,
+  "DIP_W_GOOD": 0.4,
+  "DIP_W_LEGIT": 0.15,
+  "DIP_W_NOTOR": 0.3,
+  "DIP_W_POST": 0.08,
+  "DIP_W_POWER": 0.3,
+  "DIP_W_THREAT": 0.2,
+  "DIP_W_VALUE": 1.0,
+  "EXP_ESCORT": 0.15,
+  "EXP_GOLD": 0.5,
+  "EXP_GOLD_REF": 300,
+  "EXP_GROUP": 0.3,
+  "EXP_STEALTH": 0.6,
+  "FAME_NORM": 1000,
+  "FICT_AGE_MAX": 30,
+  "FICT_AGE_MIN": 16,
+  "FICT_A_FLOOR": 80,
+  "FICT_A_MAX": 1,
+  "FICT_CAP": 89,
+  "FICT_POT_MIN": 10,
+  "FICT_TYPE_W": {
+   "COMMANDER": 20,
+   "WARRIOR": 18,
+   "STRATEGIST": 15,
+   "ADMINISTRATOR": 17,
+   "DIPLOMAT": 10,
+   "GENERALIST": 20
+  },
+  "GAP_PER_YEAR": 2,
+  "ILL_P_GRAVE": {
+   "MINOR": 0.005,
+   "MIASMA": 0.01,
+   "WOUND_FEVER": 0.015,
+   "PLAGUE": 0.03
+  },
+  "ILL_P_RECOVER": {
+   "MINOR": 0.1,
+   "MIASMA": 0.1,
+   "WOUND_FEVER": 0.1,
+   "PLAGUE": 0.1
+  },
+  "ILL_P_SEVERE": {
+   "MINOR": 0.005,
+   "MIASMA": 0.02,
+   "WOUND_FEVER": 0.02,
+   "PLAGUE": 0.04
+  },
+  "K_CMD": 0.009,
+  "LEG_BLOOD": 0.15,
+  "LEG_CAPITAL": 0.1,
+  "LEG_CAPITAL_NORM": 2,
+  "LEG_EMPEROR": 0.3,
+  "LEG_REBEL": 0.25,
+  "LEG_SOURCE": {
+   "GRANTED": 1.0,
+   "SELF": 0.7,
+   "USURPED": 0.5
+  },
+  "LEG_TITLE": {
+   "CHIEF": 0,
+   "PREFECT": 0.05,
+   "INSPECTOR": 0.15,
+   "GOVERNOR_GENERAL": 0.25,
+   "DUKE": 0.35,
+   "KING": 0.5,
+   "EMPEROR": 0.7
+  },
+  "LEG_USURP": 0.45,
+  "MERIT_BASE": {
+   "DOM": 10,
+   "TRANSPORT": 10,
+   "RECRUIT": 10,
+   "ENVOY": 10,
+   "SCHEME": 1,
+   "SCOUT": 3,
+   "BATTLE": 10,
+   "COUNCIL": 1,
+   "ORDER": 1
+  },
+  "MERIT_CITY_LOST": 100,
+  "MERIT_DEFEAT": 5,
+  "MERIT_DIP_NORM": 0.05,
+  "MERIT_ENVOY_RETURN": 5,
+  "MERIT_EVT": {
+   "CAPTURE": 2,
+   "DUEL": 3,
+   "DEBATE": 2,
+   "REARGUARD": 5,
+   "VANGUARD": 5,
+   "RESCUE": 3,
+   "ADVICE": 0.5
+  },
+  "MERIT_EVT_RANK": 0.25,
+  "MERIT_EVT_REPEAT_CAP": 6,
+  "MERIT_GRADE": "S < 20 ≤ M < 50 ≤ L",
+  "MERIT_LOSS_NORM": 1000,
+  "MERIT_ORDER_BONUS": 0.2,
+  "MERIT_ORDER_FAIL": 0.5,
+  "MERIT_PROPOSAL_SHARE": 0.2,
+  "MERIT_RECRUIT_NORM": 100,
+  "MERIT_RIOT": 30,
+  "MERIT_TRANS_NORM": 10000,
+  "MV_STAY_DETECT": 0.15,
+  "M_LAX_MIN": 0.6,
+  "M_SLOTH": 0.25,
+  "PEAK_AGE": {
+   "EARLY": 28,
+   "STANDARD": 32,
+   "LATE": 35
+  },
+  "PER_GIFT_STIPEND_MONTHS": 6,
+  "PER_W_CHARM": 0.3,
+  "PER_W_DEBATE": 0.4,
+  "PER_W_DEBATE_COUNCIL": 0.3,
+  "PER_W_ESCAPE_FAIL": 0.2,
+  "PER_W_FAME": 0.2,
+  "PER_W_GIFT": 0.15,
+  "PER_W_LEGIT": 0.3,
+  "PER_W_NOTOR": 0.3,
+  "PER_W_RANK": 0.4,
+  "PER_W_SECLUDE": 0.4,
+  "PER_W_VISIT": 0.3,
+  "PER_W_WATCH": 0.05,
+  "POST_BONUS": {
+   "VICEROY": 1,
+   "GOVERNOR": 0,
+   "RANK_ONLY": -1
+  },
+  "R0": 0.035,
+  "RANK_NORM": 4,
+  "RET_FAIL_MOR": 5,
+  "RET_FAIL_TAKE": 1.15,
+  "ROUT_RET_LOSS": 0.15,
+  "R_PARLEY_REQ": "max(인망, 책략) ≥ 60",
+  "R_STRAT_REQ": 60,
+  "SCH_AGENT_DAYS": 180,
+  "SCH_AGENT_UPKEEP": 20,
+  "SCH_BRIBE_FAIL": 0.1,
+  "SCH_BRIBE_REF": 50,
+  "SCH_BURN_FOOD": 0.15,
+  "SCH_CI_DAYS": 90,
+  "SCH_CI_MAX": 3,
+  "SCH_CI_UPKEEP": 20,
+  "SCH_COST": {
+   "UNREST": 50,
+   "RIOT": 300,
+   "SOW_DOUBT": 60,
+   "SLANDER": 0,
+   "FALSE_NEWS": 30,
+   "LURE": 30,
+   "AGENT": 200,
+   "WAYLAY": 0,
+   "SIGNAL_JAM": 50,
+   "BURN_STORE": 80,
+   "BURN_PLANK": 0,
+   "JAILBREAK": 50,
+   "STRIKE": 40,
+   "COUNTER": 100,
+   "FLUSH": 0
+  },
+  "SCH_DOUBT_REAL": 1.5,
+  "SCH_E0": {
+   "UNREST": 0.25,
+   "RIOT": 0.35,
+   "SOW_DOUBT": 0.3,
+   "SLANDER": 0.3,
+   "BRIBE": 0.2,
+   "FALSE_NEWS": 0.15,
+   "LURE": 0.2,
+   "AGENT": 0.25,
+   "SIGNAL_JAM": 0.2,
+   "BURN_STORE": 0.35,
+   "BURN_PLANK": 0.3,
+   "JAILBREAK": 0.4,
+   "STRIKE": 0.6,
+   "FLUSH": 0
+  },
+  "SCH_E_CI": 0.08,
+  "SCH_E_FAIL": 0.2,
+  "SCH_E_FAME": 0.2,
+  "SCH_E_MAX": 0.95,
+  "SCH_E_MIN": 0.03,
+  "SCH_E_WIT": 0.3,
+  "SCH_FAKE_KINDS": 4,
+  "SCH_FAKE_LIFE": 30,
+  "SCH_FAKE_MAG": 0.6,
+  "SCH_FLUSH_CI": 0.1,
+  "SCH_F_AMB_DAYS": 0.03,
+  "SCH_F_AMB_SCOUT": 0.2,
+  "SCH_F_AMB_SIZE": 0.05,
+  "SCH_F_AMB_SIZE_REF": 5000,
+  "SCH_F_AMB_WARY": 0.1,
+  "SCH_F_ENGINE": {
+   "TOWER": 0.15,
+   "RAM": 0.15,
+   "CATAPULT": 0
+  },
+  "SCH_F_EVENT": {
+   "FIRE": 0.15,
+   "FLOOD": 0.25
+  },
+  "SCH_F_FLOOD_PREP": 0.015,
+  "SCH_F_FLOOD_PREP_CAP": 10,
+  "SCH_F_GRANARY": 0.1,
+  "SCH_F_MORALE": 0.005,
+  "SCH_F_MORALE_REF": 50,
+  "SCH_F_SEASON": {
+   "FIRE": {
+    "SPRING": 0,
+    "SUMMER": -0.1,
+    "AUTUMN": 0.1,
+    "WINTER": 0.05
+   },
+   "FLOOD": {
+    "SPRING": 0.05,
+    "SUMMER": 0.15,
+    "AUTUMN": 0,
+    "WINTER": -0.2
+   }
+  },
+  "SCH_F_TERRAIN": {
+   "FIRE": {
+    "FOREST": 0.15,
+    "HILL": 0.05,
+    "PLAIN": 0.05,
+    "DEFAULT": 0
+   }
+  },
+  "SCH_F_TRAIN_OWN": {
+   "FEINT_RETREAT": 0.004
+  },
+  "SCH_F_TRAIN_REF": 50,
+  "SCH_F_TRAIN_TGT": {
+   "DISRUPT": 0.004
+  },
+  "SCH_F_VS_NAVY": 0.1,
+  "SCH_F_VS_SIEGE_UNIT": 0.1,
+  "SCH_F_WALL": {
+   "FIRE": 0.2,
+   "DISRUPT": 0.2,
+   "FLOOD": 0
+  },
+  "SCH_ICPT_CI": 0.5,
+  "SCH_ICPT_CONTACT": 0.5,
+  "SCH_ICPT_NODE": 0.03,
+  "SCH_ICPT_SIEGE": 0.4,
+  "SCH_ICPT_SIGHT": 0.5,
+  "SCH_ICPT_WAYLAY": 2.0,
+  "SCH_JAILBREAK_ADD": 0.3,
+  "SCH_JAM_DAYS": 20,
+  "SCH_JAM_MULT": 2.0,
+  "SCH_LURE_AMBUSH": 0.15,
+  "SCH_MERIT": {
+   "UNREST": 20,
+   "RIOT": 45,
+   "SOW_DOUBT": 30,
+   "SLANDER": 0,
+   "BRIBE": 20,
+   "FALSE_NEWS": 15,
+   "LURE": 20,
+   "AGENT": 30,
+   "WAYLAY": 0,
+   "SIGNAL_JAM": 15,
+   "BURN_STORE": 40,
+   "BURN_PLANK": 30,
+   "JAILBREAK": 40,
+   "STRIKE": 30,
+   "COUNTER": 0,
+   "FLUSH": 15
+  },
+  "SCH_MERIT_EXPOSED": 0.5,
+  "SCH_MERIT_RETURN": 2,
+  "SCH_P0": {
+   "FIRE": 0.35,
+   "DISRUPT": 0.4,
+   "FEINT_RETREAT": 0.45,
+   "RALLY": 0.5,
+   "FLOOD": 0.15,
+   "AMBUSH": 0.75,
+   "UNREST": 0.55,
+   "RIOT": 0.3,
+   "SOW_DOUBT": 0.4,
+   "SLANDER": 0.45,
+   "BRIBE": 0.65,
+   "FALSE_NEWS": 0.55,
+   "LURE": 0.45,
+   "AGENT": 0.45,
+   "SIGNAL_JAM": 0.5,
+   "BURN_STORE": 0.35,
+   "BURN_PLANK": 0.5,
+   "JAILBREAK": 0.4,
+   "STRIKE": 0.45,
+   "FLUSH": 0.3
+  },
+  "SCH_P0_COLLUDE": 0.4,
+  "SCH_P0_REBEL": 0.3,
+  "SCH_P0_SKIM": 0.053,
+  "SCH_PLANK_DAYS": 120,
+  "SCH_PREP_MAX": {
+   "UNREST": 10,
+   "RIOT": 15,
+   "SOW_DOUBT": 10,
+   "SLANDER": 0,
+   "BRIBE": 5,
+   "FALSE_NEWS": 5,
+   "LURE": 5,
+   "AGENT": 10,
+   "SIGNAL_JAM": 7,
+   "BURN_STORE": 7,
+   "BURN_PLANK": 3,
+   "JAILBREAK": 7,
+   "STRIKE": 5,
+   "FLUSH": 0
+  },
+  "SCH_PREP_MIN": {
+   "UNREST": 1,
+   "RIOT": 3,
+   "SOW_DOUBT": 2,
+   "SLANDER": 0,
+   "BRIBE": 0,
+   "FALSE_NEWS": 1,
+   "LURE": 1,
+   "AGENT": 2,
+   "SIGNAL_JAM": 1,
+   "BURN_STORE": 1,
+   "BURN_PLANK": 0,
+   "JAILBREAK": 1,
+   "STRIKE": 0,
+   "FLUSH": 0
+  },
+  "SCH_P_ENVOY_EXPOSE": 0.3,
+  "SCH_P_MAX": 0.9,
+  "SCH_P_MAX_F": 0.9,
+  "SCH_P_MIN": 0.05,
+  "SCH_P_MIN_F": 0.05,
+  "SCH_RALLY_REF": 60,
+  "SCH_READ_AND_PASS_P": 0.3,
+  "SCH_REFLECT_P": 1.0,
+  "SCH_RIOT_ADD": 0.3,
+  "SCH_RIOT_SUP": 40,
+  "SCH_SKIM_P_MAX": 0.6,
+  "SCH_SKIM_P_MIN": 0.005,
+  "SCH_SPYMASTER_DELAY": 0.5,
+  "SCH_UNREST_DAYS": 30,
+  "SCH_WANTED_DAYS": 180,
+  "SCH_W_ABSENT": 0.2,
+  "SCH_W_AUDIT": 0.3,
+  "SCH_W_BRIBE": 0.1,
+  "SCH_W_CI": 0.08,
+  "SCH_W_COLLUDE_DEF": 0.3,
+  "SCH_W_COLLUDE_WIT": 0.3,
+  "SCH_W_ENVOY_WIT": 0.25,
+  "SCH_W_FOLLOW": 0.5,
+  "SCH_W_GOV": 0.3,
+  "SCH_W_HIDE": 0.1,
+  "SCH_W_LOCAL": 0.1,
+  "SCH_W_PREP": 0.15,
+  "SCH_W_ROLE": 0.25,
+  "SCH_W_SKIM_RATE": 0.3,
+  "SCH_W_WIT": 1.0,
+  "SCH_W_WIT_F": {
+   "FIRE": 1.2,
+   "DISRUPT": 1.2,
+   "FEINT_RETREAT": 1.2,
+   "RALLY": 1.0,
+   "FLOOD": 1.2,
+   "AMBUSH": 1.2
+  },
+  "SIEGE_DISRUPT_MOR": 3,
+  "SIEGE_SCH_COOLDOWN": {
+   "FLOOD": 30,
+   "FIRE": 10,
+   "DISRUPT": 15
+  },
+  "SIEGE_SCH_FAIL_COOLDOWN": {
+   "FLOOD": 10,
+   "FIRE": 3,
+   "DISRUPT": 3
+  },
+  "SRCH_HIDE_FULL": 720,
+  "SRCH_P0": {
+   "VILLAGE": 0.45,
+   "TRIBAL": 0.45,
+   "SECLUSION": 0.35,
+   "CITY": 0.25
+  },
+  "SRCH_UNTARGETED": 0.15,
+  "SRCH_W_CHA": 0.3,
+  "SRCH_W_FAME_S": 0.2,
+  "SRCH_W_FAME_T": 0.3,
+  "SRCH_W_HIDE": 0.25,
+  "SRCH_W_WIT": 0.15,
+  "STAT_NORM": 100,
+  "UNIT_FOOD_CAP_DAYS": 90,
+  "VOL_RET_LOSS": 0.05
+ },
+ "matrices": {},
+ "meta": {
+  "ADV": {
+   "table": "3.1",
+   "owner": "11",
+   "src": "11 3.1 (407행)",
+   "kind": "dict",
+   "note": "전술 상성 (05 4.4 표)",
+   "enum": "local"
+  },
+  "BANDIT_ARMED_MIN": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1964행)",
+   "kind": "num",
+   "note": "무장 동행으로 셀 무용 실효 하한. 03 R-03-20의 읽기(\"그룹의 다른 장수 수\")에 이 하한만 더한다 — 문관 일행이 늘어도 싸움은 강해지지 않고, 노출만 준다(EXP_GROUP)"
+  },
+  "BANDIT_GRADE_RISK": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1961행)",
+   "kind": "memo",
+   "note": "치안 100 대로(0.0012)는 낮음, 치안 50 소로(0.0175)는 높음"
+  },
+  "BANDIT_MOB": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1962행)",
+   "kind": "memo",
+   "note": "세력 소속 습격자는 훈련된 병사"
+  },
+  "BANDIT_SIGHT_P0": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1960행)",
+   "kind": "num",
+   "note": "책략 60 보통 35%, 잠행 50%, 응시안 48%"
+  },
+  "BANDIT_SIGHT_RANGE": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1960행)",
+   "kind": "num",
+   "note": "책략 60 보통 35%, 잠행 50%, 응시안 48%"
+  },
+  "BANDIT_SIGHT_STEALTH": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1960행)",
+   "kind": "num",
+   "note": "책략 60 보통 35%, 잠행 50%, 응시안 48%"
+  },
+  "BANDIT_SIGHT_WIT": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1960행)",
+   "kind": "num",
+   "note": "책략 60 보통 35%, 잠행 50%, 응시안 48%"
+  },
+  "CHEER_MORALE_K": {
+   "table": "11.2",
+   "owner": "11",
+   "src": "11 11.2 (2040행)",
+   "kind": "num",
+   "note": "전장 하루 사기 가산 1점 = 위무 작업 배율 +5%. 04 v0.2.4 4.2 · 15.2(11 소유). (v1.2.2) 값은 v1.1 그대로이고, params11.json 이 읽도록 표 행을 더했다"
+  },
+  "CHK_CI": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1869행)",
+   "kind": "num",
+   "note": "방첩 등급 1마다"
+  },
+  "CHK_KNOWN_CAP": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1865행)",
+   "kind": "num",
+   "note": "아는 얼굴 한 명마다 +0.12, 최대 +0.36"
+  },
+  "CHK_P0": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1863행)",
+   "kind": "dict",
+   "note": "관문은 통과자를 일일이 본다. 마을은 사람을 거의 막지 않는다",
+   "enum": "NodeType|SiteType",
+   "absent": [
+    "SITE",
+    "JUNCTION",
+    "HIDEOUT"
+   ]
+  },
+  "CHK_P_MAX": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1870행)",
+   "kind": "num",
+   "note": "아무리 숨어도 3%, 아무리 유명해도 5%는 통과"
+  },
+  "CHK_P_MIN": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1870행)",
+   "kind": "num",
+   "note": "아무리 숨어도 3%, 아무리 유명해도 5%는 통과"
+  },
+  "CHK_STEALTH": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1867행)",
+   "kind": "num",
+   "note": "잠행 모드"
+  },
+  "CHK_WANTED": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1868행)",
+   "kind": "num",
+   "note": "수배자 (04 7.7)"
+  },
+  "CHK_WAYLAY": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1874행)",
+   "kind": "num",
+   "note": "04 7.3 길목 검색의 \"적 개인 장수 검문 발각 +\" 크기. 길목 장수 1명 +0.08, 최대 +0.16. 03 v0.4.1 4.8 · 14.1"
+  },
+  "CHK_WAYLAY_CAP": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1874행)",
+   "kind": "num",
+   "note": "04 7.3 길목 검색의 \"적 개인 장수 검문 발각 +\" 크기. 길목 장수 1명 +0.08, 최대 +0.16. 03 v0.4.1 4.8 · 14.1"
+  },
+  "CHK_W_FAME": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1864행)",
+   "kind": "num",
+   "note": "명성 500이면 +0.20, 1000(천하에 이름난 자)이면 +0.40"
+  },
+  "CHK_W_KNOWN": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1865행)",
+   "kind": "num",
+   "note": "아는 얼굴 한 명마다 +0.12, 최대 +0.36"
+  },
+  "CHK_W_WIT": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1866행)",
+   "kind": "num",
+   "note": "책략 20 차이 = ±0.06"
+  },
+  "DEBATE_GRADE_LOSS": {
+   "table": "7.6",
+   "owner": "11",
+   "src": "11 7.6 (1549행)",
+   "kind": "num",
+   "note": "아래 후보 비교"
+  },
+  "DEBATE_GRADE_ROUT_LOSS": {
+   "table": "7.6",
+   "owner": "11",
+   "src": "11 7.6 (1550행)",
+   "kind": "num",
+   "note": "아래 후보 비교. 04 15.6 순서 제약 1 > 0.4 > 0 ≥ -0.2 ≥ -0.5 충족"
+  },
+  "DEBATE_GRADE_WIN": {
+   "table": "7.6",
+   "owner": "11",
+   "src": "11 7.6 (1548행)",
+   "kind": "num",
+   "note": "v1.0 +10/+25 비율 유지"
+  },
+  "DIP_BROKEN_CAP": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2303행)",
+   "kind": "num",
+   "note": "보통 (3건이면 -0.60)"
+  },
+  "DIP_BROKEN_DAYS": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2303행)",
+   "kind": "num",
+   "note": "보통 (3건이면 -0.60)"
+  },
+  "DIP_THREAT_CAP": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2294행)",
+   "kind": "num",
+   "note": "결정적 (상한에서 +0.40)"
+  },
+  "DIP_W_ANNEX_POST": {
+   "table": "11.3",
+   "owner": "11",
+   "src": "11 11.3 (2068행)",
+   "kind": "num",
+   "note": "기대에 딱 맞는 자리면 +0.30, 4등급 이상 모자라면 0"
+  },
+  "DIP_W_ANNEX_PRIDE": {
+   "table": "11.3",
+   "owner": "11",
+   "src": "11 11.3 (2070행)",
+   "kind": "num",
+   "note": "야망·자존 만점 군주는 -0.50 — 웬만한 조건으로는 나라를 내놓지 않는다"
+  },
+  "DIP_W_ANNEX_SUCC": {
+   "table": "11.3",
+   "owner": "11",
+   "src": "11 11.3 (2069행)",
+   "kind": "num",
+   "note": "군주가 막 바뀐 종속국은 흔들린다"
+  },
+  "DIP_W_BOND": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2301행)",
+   "kind": "num",
+   "note": "보통"
+  },
+  "DIP_W_BROKEN": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2303행)",
+   "kind": "num",
+   "note": "보통 (3건이면 -0.60)"
+  },
+  "DIP_W_DEBATE": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2298행)",
+   "kind": "num",
+   "note": "결정적"
+  },
+  "DIP_W_DUTY": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2304행)",
+   "kind": "num",
+   "note": "결정적"
+  },
+  "DIP_W_ENVOY": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2296행)",
+   "kind": "num",
+   "note": "큼"
+  },
+  "DIP_W_FAME": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2297행)",
+   "kind": "num",
+   "note": "작음"
+  },
+  "DIP_W_GOOD": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2293행)",
+   "kind": "num",
+   "note": "결정적"
+  },
+  "DIP_W_LEGIT": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2300행)",
+   "kind": "num",
+   "note": "보통"
+  },
+  "DIP_W_NOTOR": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2302행)",
+   "kind": "num",
+   "note": "큼"
+  },
+  "DIP_W_POST": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2299행)",
+   "kind": "num",
+   "note": "작음"
+  },
+  "DIP_W_POWER": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2295행)",
+   "kind": "num",
+   "note": "보통 (전력 2배에서 +0.15)"
+  },
+  "DIP_W_THREAT": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2294행)",
+   "kind": "num",
+   "note": "결정적 (상한에서 +0.40)"
+  },
+  "DIP_W_VALUE": {
+   "table": "11.6",
+   "owner": "11",
+   "src": "11 11.6 (2292행)",
+   "kind": "num",
+   "note": "—"
+  },
+  "EXP_ESCORT": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1958행)",
+   "kind": "num",
+   "note": "수행원 5명이면 ÷1.75"
+  },
+  "EXP_GOLD": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1959행)",
+   "kind": "num",
+   "note": "금 300 이상 지니면 표적 ×1.5"
+  },
+  "EXP_GOLD_REF": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1959행)",
+   "kind": "num",
+   "note": "금 300 이상 지니면 표적 ×1.5"
+  },
+  "EXP_GROUP": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1957행)",
+   "kind": "num",
+   "note": "3인 일행이면 ÷1.6"
+  },
+  "EXP_STEALTH": {
+   "table": "10.3",
+   "owner": "11",
+   "src": "11 10.3 (1956행)",
+   "kind": "num",
+   "note": "잠행하면 산적 눈에 덜 띈다"
+  },
+  "FAME_NORM": {
+   "table": "1.4",
+   "owner": "11",
+   "src": "11 1.4 (207행)",
+   "kind": "num",
+   "note": "명성·악명 정규화"
+  },
+  "FICT_AGE_MAX": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (299행)",
+   "kind": "num",
+   "note": "등장 나이(균등). 12 FICT_SPAWN 의 등장 빈도와 함께 쓴다"
+  },
+  "FICT_AGE_MIN": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (299행)",
+   "kind": "num",
+   "note": "등장 나이(균등). 12 FICT_SPAWN 의 등장 빈도와 함께 쓴다"
+  },
+  "FICT_A_FLOOR": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (297행)",
+   "kind": "num",
+   "note": "A 등급(80 이상) 능력은 1개까지"
+  },
+  "FICT_A_MAX": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (297행)",
+   "kind": "num",
+   "note": "A 등급(80 이상) 능력은 1개까지"
+  },
+  "FICT_CAP": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (296행)",
+   "kind": "num",
+   "note": "가상 인물 잠재 상한 = A 등급 위 끝(07 K12)"
+  },
+  "FICT_POT_MIN": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (298행)",
+   "kind": "num",
+   "note": "잠재 하한"
+  },
+  "FICT_TYPE_W": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (302행)",
+   "kind": "dict",
+   "note": "원형이 없을 때만(v1.1 가중 그대로)",
+   "enum": "local"
+  },
+  "GAP_PER_YEAR": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (301행)",
+   "kind": "num",
+   "note": "07 8.5 · 06 3.11과 같음"
+  },
+  "ILL_P_GRAVE": {
+   "table": "11.1",
+   "owner": "11",
+   "src": "11 11.1 (2015행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "Illness",
+   "absent": [
+    "FRAILTY"
+   ]
+  },
+  "ILL_P_RECOVER": {
+   "table": "11.1",
+   "owner": "11",
+   "src": "11 11.1 (2016행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "Illness",
+   "absent": [
+    "FRAILTY"
+   ]
+  },
+  "ILL_P_SEVERE": {
+   "table": "11.1",
+   "owner": "11",
+   "src": "11 11.1 (2014행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "Illness",
+   "absent": [
+    "FRAILTY"
+   ]
+  },
+  "K_CMD": {
+   "table": "3.1",
+   "owner": "11",
+   "src": "11 3.1 (406행)",
+   "kind": "num",
+   "note": "지휘 차 계수, 차이는 ±60 으로 자름"
+  },
+  "LEG_BLOOD": {
+   "table": "11.11",
+   "owner": "11",
+   "src": "11 11.11 (2652행)",
+   "kind": "num",
+   "note": "황실 혈통 군주"
+  },
+  "LEG_CAPITAL": {
+   "table": "11.11",
+   "owner": "11",
+   "src": "11 11.11 (2653행)",
+   "kind": "num",
+   "note": "옛 도읍"
+  },
+  "LEG_CAPITAL_NORM": {
+   "table": "11.11",
+   "owner": "11",
+   "src": "11 11.11 (2653행)",
+   "kind": "num",
+   "note": "옛 도읍"
+  },
+  "LEG_EMPEROR": {
+   "table": "11.11",
+   "owner": "11",
+   "src": "11 11.11 (2651행)",
+   "kind": "num",
+   "note": "황제를 보호하는 세력"
+  },
+  "LEG_REBEL": {
+   "table": "11.11",
+   "owner": "11",
+   "src": "11 11.11 (2655행)",
+   "kind": "num",
+   "note": "반란으로 선 세력(04 5.12 기간)"
+  },
+  "LEG_SOURCE": {
+   "table": "11.11",
+   "owner": "11",
+   "src": "11 11.11 (2650행)",
+   "kind": "dict",
+   "note": "받은 칭호가 스스로 붙인 칭호보다 무겁다",
+   "enum": "TitleSource"
+  },
+  "LEG_TITLE": {
+   "table": "11.11",
+   "owner": "11",
+   "src": "11 11.11 (2649행)",
+   "kind": "dict",
+   "note": "높은 칭호일수록",
+   "enum": "RulerTitle"
+  },
+  "LEG_USURP": {
+   "table": "11.11",
+   "owner": "11",
+   "src": "11 11.11 (2654행)",
+   "kind": "num",
+   "note": "황제가 있는데 칭제(참칭)"
+  },
+  "MERIT_BASE": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2519행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "local"
+  },
+  "MERIT_CITY_LOST": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2535행)",
+   "kind": "num",
+   "note": "태수 관할 도시 함락"
+  },
+  "MERIT_DEFEAT": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2532행)",
+   "kind": "num",
+   "note": "패전: 잃은 병력 1천 명당 -5 (부장 절반)"
+  },
+  "MERIT_DIP_NORM": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2522행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "MERIT_ENVOY_RETURN": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2522행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "MERIT_EVT": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2578행)",
+   "kind": "dict",
+   "note": "사건 크기(battle_size 와 같은 단위). 공적 = × 10 × m(d) × 임무 1.2",
+   "enum": "local"
+  },
+  "MERIT_EVT_RANK": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2579행)",
+   "kind": "num",
+   "note": "포로 관직 등급 1당 포획 크기 가산(편장 포획 = 3, 적 군주 = 4)"
+  },
+  "MERIT_EVT_REPEAT_CAP": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2580행)",
+   "kind": "num",
+   "note": "한 전투에서 일기토·설전·건의로 받는 크기 합 상한(공적 72)"
+  },
+  "MERIT_GRADE": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2536행)",
+   "kind": "memo",
+   "note": "07 rv_order_done 등급 구간(04 8.3)"
+  },
+  "MERIT_LOSS_NORM": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2532행)",
+   "kind": "num",
+   "note": "패전: 잃은 병력 1천 명당 -5 (부장 절반)"
+  },
+  "MERIT_ORDER_BONUS": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2531행)",
+   "kind": "num",
+   "note": "임무로 한 일은 +20%"
+  },
+  "MERIT_ORDER_FAIL": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2533행)",
+   "kind": "num",
+   "note": "임무 실패·기한 초과: 약속한 보상의 절반을 깎는다"
+  },
+  "MERIT_PROPOSAL_SHARE": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2526행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "MERIT_RECRUIT_NORM": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2521행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "MERIT_RIOT": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2534행)",
+   "kind": "num",
+   "note": "태수 관할 도시 민란"
+  },
+  "MERIT_TRANS_NORM": {
+   "table": "11.10",
+   "owner": "11",
+   "src": "11 11.10 (2520행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "MV_STAY_DETECT": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1873행)",
+   "kind": "num",
+   "note": "03 R-03-9. 체류 하루의 발각 = 진입 발각의 15%"
+  },
+  "M_LAX_MIN": {
+   "table": "1.4",
+   "owner": "11",
+   "src": "11 1.4 (208행)",
+   "kind": "num",
+   "note": "성실도 m(d) 소극 구간 하한 (04 2.3)"
+  },
+  "M_SLOTH": {
+   "table": "1.4",
+   "owner": "11",
+   "src": "11 1.4 (209행)",
+   "kind": "num",
+   "note": "태업 배율"
+  },
+  "PEAK_AGE": {
+   "table": "2.4",
+   "owner": "11",
+   "src": "11 2.4 (300행)",
+   "kind": "dict",
+   "note": "8.6 · 06 v0.3 3.11 · 07 v0.3 8.5와 같음",
+   "enum": "GrowthType"
+  },
+  "PER_GIFT_STIPEND_MONTHS": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2183행)",
+   "kind": "num",
+   "note": "—"
+  },
+  "PER_W_CHARM": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2170행)",
+   "kind": "num",
+   "note": "큼"
+  },
+  "PER_W_DEBATE": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2176행)",
+   "kind": "num",
+   "note": "결정적"
+  },
+  "PER_W_DEBATE_COUNCIL": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2180행)",
+   "kind": "num",
+   "note": "큼"
+  },
+  "PER_W_ESCAPE_FAIL": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2181행)",
+   "kind": "num",
+   "note": "보통"
+  },
+  "PER_W_FAME": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2171행)",
+   "kind": "num",
+   "note": "보통"
+  },
+  "PER_W_GIFT": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2174행)",
+   "kind": "num",
+   "note": "보통"
+  },
+  "PER_W_LEGIT": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2177행)",
+   "kind": "num",
+   "note": "큼"
+  },
+  "PER_W_NOTOR": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2178행)",
+   "kind": "num",
+   "note": "큼"
+  },
+  "PER_W_RANK": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2172행)",
+   "kind": "num",
+   "note": "결정적"
+  },
+  "PER_W_SECLUDE": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2179행)",
+   "kind": "num",
+   "note": "결정적"
+  },
+  "PER_W_VISIT": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2175행)",
+   "kind": "num",
+   "note": "큼"
+  },
+  "PER_W_WATCH": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2182행)",
+   "kind": "num",
+   "note": "(확률 단위)"
+  },
+  "POST_BONUS": {
+   "table": "11.3",
+   "owner": "11",
+   "src": "11 11.3 (2071행)",
+   "kind": "dict",
+   "note": "군단 도독 자리는 등급 하나만큼 더 값지다",
+   "enum": "local"
+  },
+  "R0": {
+   "table": "3.1",
+   "owner": "11",
+   "src": "11 3.1 (405행)",
+   "kind": "num",
+   "note": "기본 일일 피해율 (전열 병력 대비)"
+  },
+  "RANK_NORM": {
+   "table": "11.5",
+   "owner": "11",
+   "src": "11 11.5 (2173행)",
+   "kind": "num",
+   "note": "—"
+  },
+  "RET_FAIL_MOR": {
+   "table": "3.8",
+   "owner": "11",
+   "src": "11 3.8 (642행)",
+   "kind": "num",
+   "note": "자발 퇴각 실패 사기 하락 (실패한 날 9-9에서 한 번)"
+  },
+  "RET_FAIL_TAKE": {
+   "table": "3.8",
+   "owner": "11",
+   "src": "11 3.8 (641행)",
+   "kind": "num",
+   "note": "자발 퇴각 실패 다음 날 받는 피해 배율. 행군대형의 방어 ↓↓(×1.20)과 따로 곱한다 → 그날 받는 피해는 평소의 약 1.4배"
+  },
+  "ROUT_RET_LOSS": {
+   "table": "3.8",
+   "owner": "11",
+   "src": "11 3.8 (640행)",
+   "kind": "num",
+   "note": "패주 중 퇴각 성공 시 손실 (× battle.retreat_loss 배율)"
+  },
+  "R_PARLEY_REQ": {
+   "table": "4.8",
+   "owner": "11",
+   "src": "11 4.8 (1174행)",
+   "kind": "memo",
+   "note": "공성 PARLEY(05 5.4)를 고를 수 있는 공격측 장수 기준. 설전 능력(7장)이 두 능력의 큰 쪽을 쓰므로 같은 기준으로 둔다"
+  },
+  "R_STRAT_REQ": {
+   "table": "4.8",
+   "owner": "11",
+   "src": "11 4.8 (1175행)",
+   "kind": "num",
+   "note": "공성 STRATAGEM, 야전 STRATAGEM(3.11) 공통"
+  },
+  "SCH_AGENT_DAYS": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2368행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_AGENT_UPKEEP": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2368행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_BRIBE_FAIL": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1872행)",
+   "kind": "num",
+   "note": "뇌물을 거절당하면 발각 +0.10"
+  },
+  "SCH_BRIBE_REF": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1871행)",
+   "kind": "num",
+   "note": "50금 -0.06, 150금 -0.12, 500금 -0.22 (저항 0.10일 때). 로그라 큰돈일수록 효율이 떨어진다"
+  },
+  "SCH_BURN_FOOD": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2371행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_CI_DAYS": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2375행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_CI_MAX": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2375행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_CI_UPKEEP": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2375행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_COST": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2361행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "SchemeKind",
+   "absent": [
+    "BRIBE"
+   ]
+  },
+  "SCH_DOUBT_REAL": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2363행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_E0": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2361행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "SchemeKind",
+   "absent": [
+    "WAYLAY",
+    "COUNTER"
+   ]
+  },
+  "SCH_E_CI": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2351행)",
+   "kind": "num",
+   "note": "실패하면 +20%p, 명성 1000이면 +20%p, 책략 100이면 -30%p"
+  },
+  "SCH_E_FAIL": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2351행)",
+   "kind": "num",
+   "note": "실패하면 +20%p, 명성 1000이면 +20%p, 책략 100이면 -30%p"
+  },
+  "SCH_E_FAME": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2351행)",
+   "kind": "num",
+   "note": "실패하면 +20%p, 명성 1000이면 +20%p, 책략 100이면 -30%p"
+  },
+  "SCH_E_MAX": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2352행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_E_MIN": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2352행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_E_WIT": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2351행)",
+   "kind": "num",
+   "note": "실패하면 +20%p, 명성 1000이면 +20%p, 책략 100이면 -30%p"
+  },
+  "SCH_FAKE_KINDS": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2366행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_FAKE_LIFE": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2366행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_FAKE_MAG": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2366행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_FLUSH_CI": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2354행)",
+   "kind": "num",
+   "note": "색출에 자기 도시 방첩이 더한다"
+  },
+  "SCH_F_AMB_DAYS": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (731행)",
+   "kind": "num",
+   "note": "매복 유지 하루마다 -0.03"
+  },
+  "SCH_F_AMB_SCOUT": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (732행)",
+   "kind": "num",
+   "note": "접근측 정찰(04 7.6) · 경계 행군"
+  },
+  "SCH_F_AMB_SIZE": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (730행)",
+   "kind": "num",
+   "note": "매복 병력 5천마다 미발각 -0.05"
+  },
+  "SCH_F_AMB_SIZE_REF": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (730행)",
+   "kind": "num",
+   "note": "매복 병력 5천마다 미발각 -0.05"
+  },
+  "SCH_F_AMB_WARY": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (732행)",
+   "kind": "num",
+   "note": "접근측 정찰(04 7.6) · 경계 행군"
+  },
+  "SCH_F_ENGINE": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (728행)",
+   "kind": "dict",
+   "note": "역공 계략(SIEGE_DEF 화공): 나무 병기는 불에 약하다(05 5.3)",
+   "enum": "SiegeEngine"
+  },
+  "SCH_F_EVENT": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (712행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "FieldScheme",
+   "absent": [
+    "DISRUPT",
+    "FEINT_RETREAT",
+    "RALLY",
+    "AMBUSH"
+   ]
+  },
+  "SCH_F_FLOOD_PREP": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (735행)",
+   "kind": "num",
+   "note": "공성 수공의 둑 준비: +0.015 × min(10, fc.siege_days). (v1.2) 04 v0.2.2 7.2.1·15.7에 칸·항·키가 반영됐다(13.2 B8)"
+  },
+  "SCH_F_FLOOD_PREP_CAP": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (735행)",
+   "kind": "num",
+   "note": "공성 수공의 둑 준비: +0.015 × min(10, fc.siege_days). (v1.2) 04 v0.2.2 7.2.1·15.7에 칸·항·키가 반영됐다(13.2 B8)"
+  },
+  "SCH_F_GRANARY": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (727행)",
+   "kind": "num",
+   "note": "공성 화공, 성 안 대창이 있으면 가산(04 \"큰 창고는 불붙이기 쉽다\"). 대창은 군량을 많이 쌓는 대신 화공 표적이 된다"
+  },
+  "SCH_F_MORALE": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (729행)",
+   "kind": "num",
+   "note": "고무: 사기 50 아래면 0.005 × (사기 - 50), 사기 30이면 -0.10. 무너진 부대일수록 일으키기 어렵다"
+  },
+  "SCH_F_MORALE_REF": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (729행)",
+   "kind": "num",
+   "note": "고무: 사기 50 아래면 0.005 × (사기 - 50), 사기 30이면 -0.10. 무너진 부대일수록 일으키기 어렵다"
+  },
+  "SCH_F_SEASON": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (720행)",
+   "kind": "dict",
+   "note": "마른 계절에 불이 번진다",
+   "enum": [
+    "FieldScheme",
+    "Season"
+   ],
+   "absent": [
+    "DISRUPT",
+    "FEINT_RETREAT",
+    "RALLY",
+    "AMBUSH"
+   ]
+  },
+  "SCH_F_TERRAIN": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (719행)",
+   "kind": "dict",
+   "note": "강변·습지·수로에서 땅 위 부대를 노린 화공은 05가 호출 전에 거른다(13.2 B9). (v1.2) 상대가 수군 부대면 예외로 허용하고 지형 보정 0 + 아래 SCH_F_VS_NAVY 로 판정한다(05 v0.3 4.5 · C19). 야전에만 쓴다",
+   "enum": [
+    "FieldScheme",
+    "Terrain"
+   ],
+   "absent": [
+    "DISRUPT",
+    "FEINT_RETREAT",
+    "RALLY",
+    "FLOOD",
+    "AMBUSH"
+   ]
+  },
+  "SCH_F_TRAIN_OWN": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (724행)",
+   "kind": "dict",
+   "note": "내 훈련 70이면 +0.08 (훈련된 군대만 거짓으로 물러날 수 있다)",
+   "enum": "FieldScheme",
+   "absent": [
+    "FIRE",
+    "DISRUPT",
+    "RALLY",
+    "FLOOD",
+    "AMBUSH"
+   ]
+  },
+  "SCH_F_TRAIN_REF": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (722행)",
+   "kind": "num",
+   "note": "훈련 항 기준"
+  },
+  "SCH_F_TRAIN_TGT": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (723행)",
+   "kind": "dict",
+   "note": "상대 훈련 80이면 -0.12",
+   "enum": "FieldScheme",
+   "absent": [
+    "FIRE",
+    "FEINT_RETREAT",
+    "RALLY",
+    "FLOOD",
+    "AMBUSH"
+   ]
+  },
+  "SCH_F_VS_NAVY": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (726행)",
+   "kind": "num",
+   "note": "야전에서 상대가 수군 부대면 화공 가산. 서로 묶인 나무배는 잘 탄다. 04 FieldCtx 에 target_is_navy 칸 추가를 제안한다(13.3 D9)"
+  },
+  "SCH_F_VS_SIEGE_UNIT": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (725행)",
+   "kind": "num",
+   "note": "야전에서 상대가 공성 부대면 화공 가산"
+  },
+  "SCH_F_WALL": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (713행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "FieldScheme",
+   "absent": [
+    "FEINT_RETREAT",
+    "RALLY",
+    "AMBUSH"
+   ]
+  },
+  "SCH_ICPT_CI": {
+   "table": "11.8",
+   "owner": "11",
+   "src": "11 11.8 (2434행)",
+   "kind": "num",
+   "note": "방첩 2단계면 그 노드 ×2"
+  },
+  "SCH_ICPT_CONTACT": {
+   "table": "11.8",
+   "owner": "11",
+   "src": "11 11.8 (2439행)",
+   "kind": "num",
+   "note": "03 E12 전령 추적 확장(☆)의 접촉 판정"
+  },
+  "SCH_ICPT_NODE": {
+   "table": "11.8",
+   "owner": "11",
+   "src": "11 11.8 (2433행)",
+   "kind": "num",
+   "note": "적 노드 하나를 지날 때 기본 3%"
+  },
+  "SCH_ICPT_SIEGE": {
+   "table": "11.8",
+   "owner": "11",
+   "src": "11 11.8 (2437행)",
+   "kind": "num",
+   "note": "포위된 성에서 나가는 서신은 40%가 먼저 막힌다"
+  },
+  "SCH_ICPT_SIGHT": {
+   "table": "11.8",
+   "owner": "11",
+   "src": "11 11.8 (2436행)",
+   "kind": "num",
+   "note": "적 시야에 노출된 노드"
+  },
+  "SCH_ICPT_WAYLAY": {
+   "table": "11.8",
+   "owner": "11",
+   "src": "11 11.8 (2435행)",
+   "kind": "num",
+   "note": "길목 검색 장수 1명이면 그 노드 ×3"
+  },
+  "SCH_JAILBREAK_ADD": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2373행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_JAM_DAYS": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2370행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_JAM_MULT": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2370행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_LURE_AMBUSH": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (733행)",
+   "kind": "num",
+   "note": "접근측이 미끼 정보(04 7.3 LURE)를 믿는 중"
+  },
+  "SCH_MERIT": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2361행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "SchemeKind"
+  },
+  "SCH_MERIT_EXPOSED": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2355행)",
+   "kind": "num",
+   "note": "성공했지만 들키면 공적 절반, 실패해도 무사 귀환하면 2"
+  },
+  "SCH_MERIT_RETURN": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2355행)",
+   "kind": "num",
+   "note": "성공했지만 들키면 공적 절반, 실패해도 무사 귀환하면 2"
+  },
+  "SCH_P0": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (710행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "FieldScheme|SchemeKind",
+   "absent": [
+    "WAYLAY",
+    "COUNTER"
+   ]
+  },
+  "SCH_P0_COLLUDE": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2475행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_P0_REBEL": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2478행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_P0_SKIM": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2475행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_PLANK_DAYS": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2372행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_PREP_MAX": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2361행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "SchemeKind",
+   "absent": [
+    "WAYLAY",
+    "COUNTER"
+   ]
+  },
+  "SCH_PREP_MIN": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2361행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "SchemeKind",
+   "absent": [
+    "WAYLAY",
+    "COUNTER"
+   ]
+  },
+  "SCH_P_ENVOY_EXPOSE": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2480행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_P_MAX": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2350행)",
+   "kind": "num",
+   "note": "전장과 같음"
+  },
+  "SCH_P_MAX_F": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (717행)",
+   "kind": "num",
+   "note": "04 15.6 제약(0 < MIN ≤ P0 ≤ MAX < 1) 충족"
+  },
+  "SCH_P_MIN": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2350행)",
+   "kind": "num",
+   "note": "전장과 같음"
+  },
+  "SCH_P_MIN_F": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (717행)",
+   "kind": "num",
+   "note": "04 15.6 제약(0 < MIN ≤ P0 ≤ MAX < 1) 충족"
+  },
+  "SCH_RALLY_REF": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (718행)",
+   "kind": "num",
+   "note": "고무의 기준 인망. 인망 60이면 SCH_P0 그대로"
+  },
+  "SCH_READ_AND_PASS_P": {
+   "table": "11.8",
+   "owner": "11",
+   "src": "11 11.8 (2438행)",
+   "kind": "num",
+   "note": "AI가 가로챈 서신을 \"몰래 읽고 보내기\"로 고를 확률"
+  },
+  "SCH_REFLECT_P": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2353행)",
+   "kind": "num",
+   "note": "되돌림 = scheme.reflect 등급값 그대로(전장과 같음)"
+  },
+  "SCH_RIOT_ADD": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2362행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_RIOT_SUP": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2362행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_SKIM_P_MAX": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2479행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_SKIM_P_MIN": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2479행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_SPYMASTER_DELAY": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2381행)",
+   "kind": "num",
+   "note": "정보관이 있으면 세작 보고 지연 ×0.5(04 5.2)"
+  },
+  "SCH_UNREST_DAYS": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2361행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SCH_WANTED_DAYS": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2380행)",
+   "kind": "num",
+   "note": "발각된 실행자 수배 기한(04 7.7)"
+  },
+  "SCH_W_ABSENT": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2479행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_AUDIT": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2478행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_BRIBE": {
+   "table": "10.1",
+   "owner": "11",
+   "src": "11 10.1 (1871행)",
+   "kind": "num",
+   "note": "50금 -0.06, 150금 -0.12, 500금 -0.22 (저항 0.10일 때). 로그라 큰돈일수록 효율이 떨어진다"
+  },
+  "SCH_W_CI": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2480행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_COLLUDE_DEF": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2477행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_COLLUDE_WIT": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2477행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_ENVOY_WIT": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2480행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_FOLLOW": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2479행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_GOV": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2479행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_HIDE": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2477행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_LOCAL": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2348행)",
+   "kind": "num",
+   "note": "대상 노드 출신·옛 근무지·유대 장수가 있으면"
+  },
+  "SCH_W_PREP": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2347행)",
+   "kind": "num",
+   "note": "준비를 다 채우면 +15%p"
+  },
+  "SCH_W_ROLE": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2476행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_SKIM_RATE": {
+   "table": "11.9",
+   "owner": "11",
+   "src": "11 11.9 (2476행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SCH_W_WIT": {
+   "table": "11.7",
+   "owner": "11",
+   "src": "11 11.7 (2346행)",
+   "kind": "num",
+   "note": "책략 10 차이 = 10%p(전장 1.2보다 작게: 전략 계략은 준비·현지가 함께 정한다)"
+  },
+  "SCH_W_WIT_F": {
+   "table": "3.11",
+   "owner": "11",
+   "src": "11 3.11 (711행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "FieldScheme"
+  },
+  "SIEGE_DISRUPT_MOR": {
+   "table": "4.8",
+   "owner": "11",
+   "src": "11 4.8 (1154행)",
+   "kind": "inline",
+   "note": ""
+  },
+  "SIEGE_SCH_COOLDOWN": {
+   "table": "4.8",
+   "owner": "11",
+   "src": "11 4.8 (1152행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "FieldScheme",
+   "absent": [
+    "FEINT_RETREAT",
+    "RALLY",
+    "AMBUSH"
+   ]
+  },
+  "SIEGE_SCH_FAIL_COOLDOWN": {
+   "table": "4.8",
+   "owner": "11",
+   "src": "11 4.8 (1152행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "FieldScheme",
+   "absent": [
+    "FEINT_RETREAT",
+    "RALLY",
+    "AMBUSH"
+   ]
+  },
+  "SRCH_HIDE_FULL": {
+   "table": "10.2",
+   "owner": "11",
+   "src": "11 10.2 (1921행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SRCH_P0": {
+   "table": "10.2",
+   "owner": "11",
+   "src": "11 10.2 (1918행)",
+   "kind": "dict",
+   "note": "",
+   "enum": "local"
+  },
+  "SRCH_UNTARGETED": {
+   "table": "10.2",
+   "owner": "11",
+   "src": "11 10.2 (1922행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SRCH_W_CHA": {
+   "table": "10.2",
+   "owner": "11",
+   "src": "11 10.2 (1919행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SRCH_W_FAME_S": {
+   "table": "10.2",
+   "owner": "11",
+   "src": "11 10.2 (1920행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SRCH_W_FAME_T": {
+   "table": "10.2",
+   "owner": "11",
+   "src": "11 10.2 (1920행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SRCH_W_HIDE": {
+   "table": "10.2",
+   "owner": "11",
+   "src": "11 10.2 (1921행)",
+   "kind": "num",
+   "note": ""
+  },
+  "SRCH_W_WIT": {
+   "table": "10.2",
+   "owner": "11",
+   "src": "11 10.2 (1919행)",
+   "kind": "num",
+   "note": ""
+  },
+  "STAT_NORM": {
+   "table": "1.4",
+   "owner": "11",
+   "src": "11 1.4 (206행)",
+   "kind": "num",
+   "note": "능력치 정규화. 능력 / STAT_NORM 은 보통 0.1~1.0, 보물·특기로 1.2까지"
+  },
+  "UNIT_FOOD_CAP_DAYS": {
+   "table": "4.8",
+   "owner": "11",
+   "src": "11 4.8 (1176행)",
+   "kind": "num",
+   "note": "휴대 군량 상한 = 출진 병력의 하루 소비량(12) × 90일. 05 4.10 \"상한은 11\""
+  },
+  "VOL_RET_LOSS": {
+   "table": "3.8",
+   "owner": "11",
+   "src": "11 3.8 (639행)",
+   "kind": "num",
+   "note": "자발 퇴각 성공 시 남은 병력 손실 (× battle.retreat_loss 배율)"
+  }
+ }
+}
